@@ -66,4 +66,4 @@ AI tools (Claude) were used to help with parts of the code, debugging and editin
 
 ## Acknowledgements
 
-The baseline CNN, training loop and evaluation code are adapted from the MGSC 673 class lab material (McGill, Prof. Sameer Borwankar). Dataset: "Game of Deep Learning: Ship Datasets" on Kaggle.
+The baseline CNN, training loop and evaluation code are adapted from the MGSC 673 class lab material (McGill, Prof. Sameer Borwankar).Dataset: [Game of Deep Learning: Ship Datasets](https://www.kaggle.com/datasets/arpitjain007/game-of-deep-learning-ship-datasets) on Kaggle, licensed under the [Database Contents License (DbCL) v1.0](https://opendatacommons.org/licenses/dbcl/1-0/).
