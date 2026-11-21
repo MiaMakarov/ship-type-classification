@@ -1,0 +1,24 @@
+# Kaggle dataset (download it separately, see README)
+train/
+test/
+images/*.jpg
+*.jpg
+*.jpeg
+*.zip
+*.csv
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
